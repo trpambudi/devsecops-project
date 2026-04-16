@@ -1,0 +1,4 @@
+nama saya trpambudi
+saya belajar devsecops
+docker sudah terinstall
+git sudah terkonfigurasi
